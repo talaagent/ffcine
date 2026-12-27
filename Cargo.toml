@@ -67,7 +67,7 @@ image = { version = "0.25.10", default-features = false, features = [
   "jpeg",
 ] }
 # Chapters and cover art written into finished MP4s.
-mp4-atom = "0.17.1"
+mp4-atom = "0.18.0"
 # Ingest checksums (verify copies against the card).
 blake3 = "1.8.7"
 # Command-line parsing, derive API.
